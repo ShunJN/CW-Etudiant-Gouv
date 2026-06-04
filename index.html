@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Projet" content="MesServicesEtudiant">
+    <link rel="stylesheet" type="text/css" href="css.css">
+    <script src="code.js" defer></script>
+    <title>Accueil - Services Étudiant</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav" id="nav">
+            <div class="nav-left">
+    <div href="#" id="openBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<div class="nav-center-left">
+    <div class="information">
+        <p>Suivez-nous</p>
+    </div>
+</div>
+
+<div class="nav-social">
+    <div class="social-icons">
+        <a href="https://www.facebook.com/etudiantgouv" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/etudiantgouv" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+</div>
+
+<div class="nav-links">
+    <a href="https://www.etudiant.gouv.fr/fr" target="_blank">etudiant.gouv.fr</a>
+    <a href="#accueil">Accueil</a>
+</div>
+
+            <div class="navigation">
+                <a href="#dossier">Dossier</a>
+                <a href="#parcoursup">Parcoursup</a>
+                <a href="#logement">Logement</a>
+            </div>
+
+            <div class="auth">
+                <a href="https://www.messervices.etudiant.gouv.fr/oauth2/login" target="_blank" rel="noopener noreferrer">Connexion</a>
+                <a href="https://messervices.etudiant.gouv.fr/enregistrement">Inscription</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Navigation -->
+    <div id="mySidenav" class="sidenav">
+        <a id="closeBtn" href="#" class="close">×</a>
+        <ul>
+            <li>
+                <a>Votre Dossier Social Étudiant</a>
+                <ul class="sub-menu">
+                    <li><a href="https://www.lescrous.fr/nos-services/une-offre-de-services-riche-et-de-qualite-pour-tous-les-etudiants/#simulateur-de-bourse-testez-votre-eligibilite" target="_blank">Simulateur de bourse</a></li>
+                    <li><a href="https://www.messervices.etudiant.gouv.fr/envole/oauth2/login?redirect=/depot/" target="_blank" rel="noopener noreferrer">Demande de dossier social étudiant (DSE)</a></li>
+                    <li><a href="https://www.messervices.etudiant.gouv.fr/envole/oauth2/login?redirect=/suivi/" target="_blank" rel="noopener noreferrer">Suivi du dossier social étudiant (DSE)</a></li>
+                    <li><a href="https://www.etudiant.gouv.fr/fr/guide-de-letudiant" target="_blank">Guide de l'étudiant</a></li>
+                </ul>
+            </li>
+            <li>
+                <a>Vos Études</a>
+                <ul class="sub-menu">
+                    <li><a href="https://www.parcoursup.fr/" target="_blank">Parcoursup</a></li>
+                    <li><a href="https://amp.etudiant.gouv.fr/" target="_blank">Aide à la mobilité Parcoursup</a></li>
+                    <li><a href="https://www.messervices.etudiant.gouv.fr/envole/oauth2/login?redirect=/mobilite-master/" target="_blank" rel="noopener noreferrer">Aide à la mobilité master</a></li>
+                    <li><a href="https://cvec.etudiant.gouv.fr/" target="_blank">Contribution vie étudiante et de campus</a></li>
+                </ul>
+            </li>
+            <li>
+                <a>Vous Loger</a>
+                <ul class="sub-menu">
+                    <li><a href="https://trouverunlogement.lescrous.fr/" target="_blank">En résidence Crous</a></li>
+                    <li><a href="https://logement.campus-paris-saclay.fr/" target="_blank">Campus Paris-Saclay</a></li>
+                    <li><a href="https://www.lokaviz.fr/" target="_blank">Chez un particulier</a></li>
+                    <li><a href="https://www.visale.fr/" target="_blank">Visale Votre garant</a></li>
+                    <li><a href="https://www.bedandcrous.com/" target="_blank">Bed & Crous bouger/voyager</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Section Accueil -->
+        <section id="accueil">
+            <div class="accueil">
+                <div class="hero-content">
+                    <h1>Entre dans la vie<br> étudiante avec une bourse<br> et un logement</h1>
+                    <p>Découvre un monde de possibilités et d'avantages exclusifs pour les étudiants</p>
+                </div>
+                <img src="https://www.gouvernement.fr/upload/media/content/0001/06/6361e524e71af306d9b5a6e2546f6994f7582abc.png" alt="Image d'accueil">
+            </div>
+        </section>
+
+        <!-- Section Dossier -->
+        <section id="dossier">
+            <div class="section-header">
+                <h2>Gère ton dossier 📂</h2>
+            </div>
+            <div class="dossier-content">
+                <div class="dossier-image">
+    <img src="images/dossier-etudiant.png" alt="Étudiant remplissant son dossier">
+</div>
+                <div class="dossier-buttons">
+                    <a href="https://www.messervices.etudiant.gouv.fr/envole/oauth2/login?redirect=/depot/">
+                        <button>Demande de Dossier</button>
+                    </a>
+                    <a href="https://www.messervices.etudiant.gouv.fr/envole/oauth2/login?redirect=/suivi/">
+                        <button>Suivi du Dossier</button>
+                    </a>
+                    <a href="https://simulateur.lescrous.fr/" target="_blank">
+                        <button>Simulateur de Bourse</button>
+                    </a>
+                    <a href="https://www.etudiant.gouv.fr/fr/guide-de-letudiant" target="_blank">
+                        <button>Guide de l'étudiant</button>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Parcoursup -->
+        <section id="parcoursup">
+  <div class="parcoursup-overlay"></div>
+  <img src="images/etude.png" alt="Étudiants travaillant ensemble" class="parcoursup-bg">
+  <div class="parcoursup-content">
+    <div class="section-header">
+      <h2>À propos de tes<br> études 💻</h2>
+    </div>
+    <div class="parcoursup-buttons">
+      <a href="https://www.parcoursup.fr" target="_blank">
+        <button>PARCOURSUP</button>
+      </a>
+      <a href="https://amp.etudiant.gouv.fr" target="_blank">
+        <button>Aide à la mobilité Parcoursup</button>
+      </a>
+      <a href="https://www.messervices.etudiant.gouv.fr/envole/oauth2/login?redirect=/mobilite-master/" target="_blank" rel="noopener noreferrer">
+        <button>Aide à la mobilité master</button>
+      </a>
+      <a href="https://cvec.etudiant.gouv.fr" target="_blank">
+        <button>Contribution Vie étudiante et de Campus CVEC</button>
+      </a>
+    </div>
+  </div>
+</section>
+
+        <!-- Section Logement -->
+        <section id="logement">
+            <div class="section-header">
+                <h2>Trouve un logement 🏢</h2>
+            </div>
+            <div class="logement-content">
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7434.877345357236!2d2.3637890406495865!3d48.78902816132709!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sfr!2sfr!4v1702464112634!5m2!1sfr!2sfr" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Carte des logements">
+                    </iframe>
+                </div>
+                <div class="logement-buttons">
+                    <a href="https://www.messervices.etudiant.gouv.fr/envole/oauth2/login?redirect=/dossier-locatif/" target="_blank" rel="noopener noreferrer">
+                        <button>Ton dossier locatif</button>
+                    </a>
+                    <a href="https://trouverunlogement.lescrous.fr/" target="_blank">
+                        <button>Le trouver en résidence Crous</button>
+                    </a>
+                    <a href="https://logement.campus-paris-saclay.fr/" target="_blank">
+                        <button>Dans un campus Paris-Saclay</button>
+                    </a>
+                    <a href="https://www.lokaviz.fr/" target="_blank">
+                        <button>Chez un particulier</button>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Services Étudiants</h3>
+                <p>Votre portail unique pour tous vos services étudiants en France.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/etudiantgouv" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://twitter.com/etudiantgouv" target="_blank" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/etudiantgouv" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="#dossier">Dossier Social Étudiant</a></li>
+                    <li><a href="#parcoursup">Parcoursup</a></li>
+                    <li><a href="#logement">Logement</a></li>
+                    <li><a href="https://www.etudiant.gouv.fr/fr/guide-de-letudiant" target="_blank">Guide de l'étudiant</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services CROUS</h3>
+                <ul>
+                    <li><a href="https://www.lescrous.fr/" target="_blank">Les CROUS</a></li>
+                    <li><a href="https://trouverunlogement.lescrous.fr/" target="_blank">Logement CROUS</a></li>
+                    <li><a href="https://www.jobaviz.fr/" target="_blank">Jobs étudiants</a></li>
+                    <li><a href="https://www.izly.fr/" target="_blank">Paiement campus</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact & Aide</h3>
+                <ul>
+                    <li><a href="https://mesrdv.etudiant.gouv.fr/fr" target="_blank">Prendre RDV</a></li>
+                    <li><a href="https://www.messervices.etudiant.gouv.fr/envole/message/new" target="_blank">Assistance</a></li>
+                    <li><a href="https://www.etudiant.gouv.fr/fr" target="_blank">etudiant.gouv.fr</a></li>
+                    <li><a href="tel:0806000278">0 806 000 278</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2024 Services Étudiants - Ministère de l'Enseignement supérieur et de la Recherche</p>
+                <div class="footer-links">
+                    <a href="#" target="_blank">Mentions légales</a>
+                    <a href="#" target="_blank">Politique de confidentialité</a>
+                    <a href="#" target="_blank">Accessibilité</a>
+                    <a href="#" target="_blank">Plan du site</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
