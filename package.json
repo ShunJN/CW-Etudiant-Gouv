@@ -1,8 +1,8 @@
 {
-  "name": "my-v0-project",
+  "name": "cw-etudiant-gouv",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "echo 'no build script'"
+    "build": "mkdir -p public && cp index.html css.css code.js public/ && if [ -d images ]; then cp -r images public/; fi"
   }
 }

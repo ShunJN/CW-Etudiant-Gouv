@@ -41,6 +41,20 @@ python3 -m http.server 8000
 
 Puis ouvrez [http://localhost:8000](http://localhost:8000).
 
+## Déployer sur Vercel
+
+Ce projet est un **site statique** (HTML/CSS/JS), pas une app Next.js. Vercel exécute `npm run build`, qui copie les fichiers dans `public/`, puis déploie ce dossier.
+
+1. Pousse le dépôt sur GitHub et importe-le sur [vercel.com](https://vercel.com).
+2. Laisse Vercel lire `vercel.json` (preset **Other**, sortie `public`).
+3. Si l’erreur persiste, dans **Project Settings → General** :
+   - **Framework Preset** : Other
+   - **Build Command** : `npm run build`
+   - **Output Directory** : `public`
+   - **Install Command** : vide
+
+Pense à versionner le dossier `images/` s’il contient tes visuels (sinon les images locales ne s’afficheront pas en prod).
+
 ## Technologies
 
 - HTML5 sémantique
